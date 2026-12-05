@@ -1,0 +1,7 @@
+bin/
+results/.done_*
+results/.todo_*
+*.gcda
+__pycache__/
+tests/out/
+results/driver_*
